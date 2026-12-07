@@ -37,7 +37,7 @@ An AI-powered travel platform for discovering the many worlds of Karnataka, buil
 - Offline mode, Firebase, payments and an admin workflow
 - A complete consumer product, not just an itinerary generator
 
-### Vigyl
+### Vigyl · [github.com/ankithm-113/vigyl](https://github.com/ankithm-113/vigyl)
 A developer agent that lives on your server: it notices a failed build, proposes the fix, and **writes nothing until a person approves the diff**, from the web or from Claude over MCP. Currently building.
 
 - First public piece: **[Vigyl Hub](https://vigyl-hub-nrxoa2kjeq-el.a.run.app/servers)** · CLI on npm as `@vigylx/cli`
@@ -46,15 +46,15 @@ A developer agent that lives on your server: it notices a failed build, proposes
 
 ## Open source
 
-[![Contributor](https://img.shields.io/badge/69%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+[![Contributor](https://img.shields.io/badge/75%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
-**69 merged pull requests into [Kestra](https://github.com/kestra-io/kestra)** during Hacktoberfest 2026: **30 fixes and features** in the core engine and plugins (HubSpot, Twilio, Airtable, PagerDuty, AWS, compression and more) and **39 workflow blueprints**. Most fixes start from a bug I found and reported myself, verified at the root cause and shipped with a regression test. [See every merged PR →](https://github.com/pulls?q=is%3Apr+author%3AAnkith-m1006+org%3Akestra-io+is%3Amerged)
+**75 merged pull requests into [Kestra](https://github.com/kestra-io/kestra)** during Hacktoberfest 2026: **36 fixes and features** in the core engine and plugins (HubSpot, Twilio, Airtable, PagerDuty, AWS, compression and more) and **39 workflow blueprints**. Most fixes start from a bug I found and reported myself, verified at the root cause and shipped with a regression test. [See every merged PR →](https://github.com/pulls?q=is%3Apr+author%3AAnkith-m1006+org%3Akestra-io+is%3Amerged)
 
 ---
 
 ## Research & evaluation
 
-- **[Ghost Packages](https://github.com/Ankith-m1006/ghost-packages)** · 150 coding prompts to Gemma 4, every install checked live on PyPI and npm. One invented package name came back in 3 of 4 re-asks, predictable enough for an attacker to register. Ships `ghostcheck`, a guard for ghost dependencies.
+- **[Ghost Packages](https://github.com/Ankith-m1006/ghostcheck)** · 150 coding prompts to Gemma 4, every install checked live on PyPI and npm. One invented package name came back in 3 of 4 re-asks, predictable enough for an attacker to register. Ships [`ghostcheck`](https://github.com/Ankith-m1006/ghostcheck), a guard for ghost dependencies. Follow-up paper: **[Ghosts in the Loop](https://github.com/Ankith-m1006/ghosts-in-the-loop)**, Gemma 4 coding agents that really run `pip` and `npm`.
 - **[Indian business data benchmark](https://www.kaggle.com/benchmarks/ankith111111111/indian-business-data-gst-upi-and-lakh-crore)** · 11 models tested on GST rules, UPI references and lakh/crore numbers on Kaggle. Several famous models got Puducherry's GST details wrong.
 - **[DawaiGraph](https://github.com/Ankith-m1006/dawaigraph)** · 160K drug-interaction pairs and 70K Indian medicine brands in a graph. An LLM alone found 40% of known interactions on real regimens; graph-backed answers stayed faithful to the source.
 
@@ -62,7 +62,7 @@ A developer agent that lives on your server: it notices a failed build, proposes
 
 ## Hackathon builds, 2026
 
-Gatekeeper (Flip the Switch) · Vigyl Hub (Builder.io Agent-Native) · [PlateProof](https://github.com/Ankith-m1006/plateproof) (Meta) · DawaiGraph (Graph Hacks) · ShipLog (Wispr Flow, built by voice for 15 days) · Amma's Hour (Amazon Alexa+) · Backlog (Codex × TwitchCon) · [Wolfpack](https://github.com/Ankith-m1006/wolfpack) · Shortlisted, 1 of 6 teams, at the Steer Club hackathon
+[Séance](https://github.com/Ankith-m1006/seance) (Kiroween) · Gatekeeper (Flip the Switch, won Code with Wispr) · [Mahiti Voice](https://github.com/Ankith-m1006/mahiti-voice) (India Runs on Voice) · [Rehearsal](https://github.com/Ankith-m1006/rehearsal) (PayPal) · [QuorumGuard](https://github.com/Ankith-m1006/quorumguard) (NEAR) · Vigyl Hub (Builder.io Agent-Native) · [PlateProof](https://github.com/Ankith-m1006/plateproof) (Meta) · DawaiGraph (Graph Hacks) · ShipLog (Wispr Flow, built by voice for 15 days) · Amma's Hour (Amazon Alexa+) · Backlog (Codex × TwitchCon) · [Wolfpack](https://github.com/Ankith-m1006/wolfpack) · Shortlisted, 1 of 6 teams, at the Steer Club hackathon
 
 ---
 
@@ -95,11 +95,10 @@ Selected for the India–Japan government exchange program: Japanese engineering
 
 ## Tech stack
 
-**Languages** `TypeScript` `JavaScript` `Python` `C++` `SQL`  
-**Frontend & mobile** `React` `Next.js` `React Native` `Expo` `Tailwind CSS` `Zustand` `Remotion`  
-**Backend** `FastAPI` `Node.js` `Express` `REST` `WebSockets` `Socket.IO` `Redis`  
-**AI / ML** `LLM evaluation` `AI agents` `MCP` `ONNX` `PyTorch` `STT` `TTS` `OCR` `NER` `Machine translation`  
-**Data & cloud** `PostgreSQL` `MongoDB` `Firestore` `Docker` `Google Cloud` `AWS` `Firebase` `GitHub Actions`
+**Languages** `TypeScript` `Python`  
+**AI** `LLM evaluation` `AI agents` `MCP` `ONNX inference` `Speech & OCR pipelines`  
+**Web & mobile** `React` `Next.js` `React Native (Expo)`  
+**Backend & cloud** `FastAPI` `Node.js` `WebSockets + Redis` `Docker` `GCP / AWS`
 
 ---
 
